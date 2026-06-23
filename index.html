@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📝 Smart To-Do Manager</h1>
+
+    <div class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter task..."
+        >
+
+        <select id="priority">
+            <option value="High">🔥 High</option>
+            <option value="Medium">⚡ Medium</option>
+            <option value="Low">🌿 Low</option>
+        </select>
+
+        <input
+            type="date"
+            id="dueDate"
+        >
+
+        <button id="addBtn">
+            Add Task
+        </button>
+
+    </div>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search tasks..."
+        >
+    </div>
+
+    <div class="stats">
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="progressText">
+            Progress: 0%
+        </p>
+
+        <div class="counter">
+            Total:
+            <span id="totalTasks">0</span>
+
+            |
+            Done:
+            <span id="completedTasks">0</span>
+        </div>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button id="clearAll">
+        Clear All Tasks
+    </button>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+  </html>
